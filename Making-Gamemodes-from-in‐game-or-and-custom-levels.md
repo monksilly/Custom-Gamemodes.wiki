@@ -40,7 +40,7 @@ These are the fundamental details about your gamemode, like its name, who made i
 | `screenIcon`         | `string`   | **Yes**   | The filename of the screen image for your gamemode's screen. This file **must** be in your `Assets/` folder.                                                                                                         | `"screen_icon1.png"` (assuming you have `YourChosenFolderName/Assets/screen_icon1.png`)          |
 | `assetBundleFileName`| `string`   | No        | **Only include this if you have custom levels in a Unity AssetBundle.** This is the name of your asset bundle file (if your AssetBundle has a extension, e.g. `.unity3d`, it needs to be included in the field). If you're only using in-game levels, omit this field. | `"my_custom_levels_bundle"`            |
 | `gameType`           | `string`   | No        | An internal identifier for the type of gamemode. Usually optional unless specified by advanced modding guides.                                                                                                        | Valid options are:<br> `"endless"`,<br>`"standard"`,<br>`"playlist"`,<br>`"playlist-shuffle"`,<br>`"single"`                                                                          |
-| `regions`            | `list of objects` | **Yes**   | This is where you define **which levels** your gamemode will use, organized into logical groups. This is crucial!                                                                                                     | See "[Organizing Your Levels](#)" below.                           |
+| `regions`            | `list of objects` | **Yes**   | This is where you define **which levels** your gamemode will use, organized into logical groups. This is crucial!                                                                                                     | See "[Organizing Your Levels](#organizing-your-levels-regions-and-subregions)" below.                           |
 
 ---
 
@@ -55,7 +55,7 @@ A `region` is a broad grouping of levels. You can have multiple regions, like "U
 | Field Name   | Type       | Required? | Description                                                                      | Example Value(s)       |
 | :----------- | :--------- | :--------: | :------------------------------------------------------------------------------- | :----------------------- |
 | `regionName` | `string`   | **Yes**   | The display name for this group of levels.                                       | `"Underworks"`      |
-| `subregions` | `list of objects` | **Yes**   | A list of `subregions` within this larger region. This is where you pick the actual levels. | See "[B. Subregions](#)" below. |
+| `subregions` | `list of objects` | **Yes**   | A list of `subregions` within this larger region. This is where you pick the actual levels. | See "[B. Subregions](#b-subregions)" below. |
 
 #### B. Subregions
 
